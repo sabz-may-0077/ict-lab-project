@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple, step-by-step first-aid guide for burns, cuts, choking, fainting and nosebleeds.">
+  <title>First Aid Guide | First-Aid &amp; Emergency</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Person 1's shared stylesheet (loads first), then my page styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/firstaid.css">
+</head>
+<body>
+
+  <!-- ===== Emergency strip ===== -->
+  <div class="alert-strip">
+    In a serious emergency, call <a href="tel:1122">Rescue 1122</a> first, then give first aid.
+  </div>
+
+  <!-- ===== Navbar (same links on every page) ===== -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg>
+        </span>
+        LifeLine
+      </a>
+      <button class="menu-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="firstaid.html" class="active">First Aid</a></li>
+        <li><a href="cpr.html">CPR</a></li>
+        <li><a href="contacts.html">Contacts</a></li>
+        <li><a href="hospital.html">Hospitals</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">First-Aid Guide</span>
+        <h1>Know what to do in the first few minutes</h1>
+        <p>Clear, short steps for the most common emergencies at home, school and on the road. Stay calm, keep yourself safe, and follow the steps.</p>
+        <div class="hero-actions">
+          <a href="#topics" class="btn btn-white">View first-aid steps</a>
+          <a href="cpr.html" class="btn btn-ghost">Learn CPR &rarr;</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h3>Before you help, remember D-R-A-B</h3>
+        <ul class="check-list">
+          <li><span><b>Danger:</b> make sure the area is safe for you.</span></li>
+          <li><span><b>Response:</b> talk to them and tap their shoulders.</span></li>
+          <li><span><b>Airway:</b> tilt the head back gently to open it.</span></li>
+          <li><span><b>Breathing:</b> look and listen for up to 10 seconds.</span></li>
+        </ul>
+      </aside>
+    </div>
+  </header>
+
+  <!-- ===== Search + filter ===== -->
+  <div class="container">
+    <div class="toolbar">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5d6473" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" id="search" placeholder="Search, e.g. bleeding, water, cough...">
+      </label>
+      <div class="chips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="burns">Burns</button>
+        <button class="chip" data-filter="cuts">Cuts</button>
+        <button class="chip" data-filter="choking">Choking</button>
+        <button class="chip" data-filter="fainting">Fainting</button>
+        <button class="chip" data-filter="nosebleed">Nosebleed</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Topics ===== -->
+  <main>
+    <section class="section" id="topics">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Step by step</span>
+          <h2>Common emergencies</h2>
+          <p>Tap a topic to see what to do. Each one has the steps, what <b>not</b> to do, and when to call for help.</p>
+          <div class="hero-actions" style="justify-content:center;margin-top:18px">
+            <button class="btn btn-outline" id="openAll">Open all</button>
+            <button class="btn btn-outline" id="closeAll">Close all</button>
+            <button class="btn btn-red" id="printBtn">Print guide</button>
+          </div>
+        </div>
+
+        <div class="topics">
+
+          <!-- ---------- BURNS ---------- -->
+          <article class="topic open reveal" id="burns" data-topic="burns">
+            <button class="topic-head" aria-expanded="true">
+              <div class="topic-img">
+                <svg viewBox="0 0 64 64" aria-label="Flame">
+                  <path d="M32 4c3 11 15 17 15 32a15 15 0 0 1-30 0c0-9 4-14 8-18 0 6 2 9 6 11-2-10-1-18 1-25z" fill="#c62828"/>
+                  <path d="M32 30c1 5 7 8 7 15a7 7 0 0 1-14 0c0-4 2-6 4-8 0 3 1 4 3 5-1-4-1-8 0-12z" fill="#ffb74d"/>
+                </svg>
+              </div>
+              <div class="topic-title">
+                <span class="badge badge-high">Act fast</span>
+                <h3>Burns</h3>
+                <p>From hot water, a stove, an iron or fire.</p>
+              </div>
+              <span class="toggle-icon">+</span>
+            </button>
+            <div class="topic-body"><div class="inner">
+              <div class="topic-content">
+                <ol class="steps">
+                  <li><div><strong>Stop the burning</strong><span>Move away from the heat. If clothes are on fire: stop, drop and roll.</span></div></li>
+                  <li><div><strong>Cool with running water</strong><span>Hold the burn under cool (not ice-cold) running tap water for <b>20 minutes</b>.</span></div></li>
+                  <li><div><strong>Remove tight items</strong><span>Take off rings, watches or clothing near the burn, unless they are stuck to the skin.</span></div></li>
+                  <li><div><strong>Cover it loosely</strong><span>Use cling film or a clean, non-fluffy cloth. Do not wrap it tightly.</span></div></li>
+                  <li><div><strong>Keep them warm</strong><span>Cool the burn, not the whole person, especially children.</span></div></li>
+                </ol>
+                <div class="side">
+                  <div class="box box-dont">
+                    <h4>Do not</h4>
+                    <ul>
+                      <li>Put ice, butter, toothpaste or oil on it</li>
+                      <li>Burst any blisters</li>
+                      <li>Pull off clothing that is stuck</li>
+                    </ul>
+                  </div>
+                  <div class="box box-call">
+                    <h4>Call 1122 if</h4>
+                    <ul>
+                      <li>The burn is larger than the person's palm</li>
+                      <li>It is on the face, hands, feet or private area</li>
+                      <li>It is from chemicals or electricity</li>
+                      <li>The person is a baby, child or elderly</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </article>
+
+          <!-- ---------- CUTS ---------- -->
+          <article class="topic reveal" id="cuts" data-topic="cuts">
+            <button class="topic-head" aria-expanded="false">
+              <div class="topic-img">
+                <svg viewBox="0 0 64 64" aria-label="Bandage">
+                  <g transform="rotate(-45 32 32)">
+                    <rect x="6" y="22" width="52" height="20" rx="10" fill="#e0a77a"/>
+                    <rect x="22" y="22" width="20" height="20" fill="#f3cfa9"/>
+                    <circle cx="28" cy="28" r="1.6" fill="#c58c62"/><circle cx="36" cy="28" r="1.6" fill="#c58c62"/>
+                    <circle cx="28" cy="36" r="1.6" fill="#c58c62"/><circle cx="36" cy="36" r="1.6" fill="#c58c62"/>
+                  </g>
+                  <path d="M48 10c2 3 4 5 4 8a4 4 0 0 1-8 0c0-3 2-5 4-8z" fill="#c62828"/>
+                </svg>
+              </div>
+              <div class="topic-title">
+                <span class="badge badge-med">Common</span>
+                <h3>Cuts &amp; Bleeding</h3>
+                <p>Small cuts, grazes and deeper wounds.</p>
+              </div>
+              <span class="toggle-icon">+</span>
+            </button>
+            <div class="topic-body"><div class="inner">
+              <div class="topic-content">
+                <ol class="steps">
+                  <li><div><strong>Protect yourself</strong><span>Wash your hands or wear gloves if you have them.</span></div></li>
+                  <li><div><strong>Press on the wound</strong><span>Press firmly with a clean cloth or pad until the bleeding stops (usually 5 to 10 minutes).</span></div></li>
+                  <li><div><strong>Raise the injured part</strong><span>If possible, hold the cut above the level of the heart.</span></div></li>
+                  <li><div><strong>Clean the cut</strong><span>Once bleeding stops, rinse gently under clean running water.</span></div></li>
+                  <li><div><strong>Cover it</strong><span>Put on a plaster or sterile dressing and keep it clean and dry.</span></div></li>
+                </ol>
+                <div class="side">
+                  <div class="box box-dont">
+                    <h4>Do not</h4>
+                    <ul>
+                      <li>Pull out glass or objects stuck in the wound</li>
+                      <li>Keep lifting the cloth to check the bleeding</li>
+                    </ul>
+                  </div>
+                  <div class="box box-call">
+                    <h4>Call 1122 if</h4>
+                    <ul>
+                      <li>Blood is spurting or will not stop</li>
+                      <li>The cut is deep or gaping</li>
+                      <li>Something is stuck inside it</li>
+                    </ul>
+                  </div>
+                  <div class="box box-tip">
+                    <h4>Tip</h4>
+                    <ul><li>If blood soaks through, add another pad on top. Do not remove the first one.</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </article>
+
+          <!-- ---------- CHOKING ---------- -->
+          <article class="topic reveal" id="choking" data-topic="choking">
+            <button class="topic-head" aria-expanded="false">
+              <div class="topic-img">
+                <svg viewBox="0 0 64 64" aria-label="Person choking">
+                  <circle cx="32" cy="18" r="11" fill="#c62828"/>
+                  <path d="M12 60c0-14 9-24 20-24s20 10 20 24z" fill="#c62828"/>
+                  <rect x="20" y="28" width="10" height="7" rx="3.5" fill="#ffcdd2" transform="rotate(20 25 31)"/>
+                  <rect x="34" y="28" width="10" height="7" rx="3.5" fill="#ffcdd2" transform="rotate(-20 39 31)"/>
+                  <path d="M50 8l4-4M54 14h5M50 20l4 3" stroke="#c62828" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="topic-title">
+                <span class="badge badge-high">Life-threatening</span>
+                <h3>Choking (adults &amp; older children)</h3>
+                <p>When food or an object blocks the airway.</p>
+              </div>
+              <span class="toggle-icon">+</span>
+            </button>
+            <div class="topic-body"><div class="inner">
+              <div class="topic-content">
+                <ol class="steps">
+                  <li><div><strong>Encourage coughing</strong><span>If they can cough, speak or breathe, tell them to keep coughing.</span></div></li>
+                  <li><div><strong>Give 5 back blows</strong><span>Lean them forward and hit firmly between the shoulder blades with the heel of your hand.</span></div></li>
+                  <li><div><strong>Give 5 abdominal thrusts</strong><span>Stand behind them, make a fist just above the belly button, and pull sharply inwards and upwards.</span></div></li>
+                  <li><div><strong>Repeat and call 1122</strong><span>Keep switching 5 back blows and 5 thrusts until the object comes out or help arrives.</span></div></li>
+                  <li><div><strong>If they become unresponsive</strong><span>Lay them on the floor and start <a href="cpr.html">CPR</a>.</span></div></li>
+                </ol>
+                <div class="side">
+                  <div class="box box-dont">
+                    <h4>Do not</h4>
+                    <ul>
+                      <li>Put your fingers blindly into the mouth</li>
+                      <li>Give abdominal thrusts to babies under 1 year</li>
+                    </ul>
+                  </div>
+                  <div class="box box-call">
+                    <h4>See a doctor</h4>
+                    <ul><li>Anyone who was given abdominal thrusts should be checked by a doctor afterwards.</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </article>
+
+          <!-- ---------- FAINTING ---------- -->
+          <article class="topic reveal" id="fainting" data-topic="fainting">
+            <button class="topic-head" aria-expanded="false">
+              <div class="topic-img">
+                <svg viewBox="0 0 64 64" aria-label="Person lying with legs raised">
+                  <rect x="4" y="50" width="56" height="4" rx="2" fill="#e57373"/>
+                  <circle cx="12" cy="42" r="6" fill="#c62828"/>
+                  <rect x="18" y="38" width="22" height="9" rx="4.5" fill="#c62828"/>
+                  <path d="M38 42l18-16" stroke="#c62828" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M46 10l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#ffb74d"/>
+                </svg>
+              </div>
+              <div class="topic-title">
+                <span class="badge badge-med">Common</span>
+                <h3>Fainting</h3>
+                <p>A short loss of consciousness, often from heat or standing too long.</p>
+              </div>
+              <span class="toggle-icon">+</span>
+            </button>
+            <div class="topic-body"><div class="inner">
+              <div class="topic-content">
+                <ol class="steps">
+                  <li><div><strong>Lay them down</strong><span>Help them lie flat on their back.</span></div></li>
+                  <li><div><strong>Raise their legs</strong><span>Lift their legs about 30 cm so blood flows back to the brain.</span></div></li>
+                  <li><div><strong>Give fresh air</strong><span>Loosen tight clothing, open a window and move people back.</span></div></li>
+                  <li><div><strong>Check breathing</strong><span>Most people wake up within a minute. Help them sit up slowly.</span></div></li>
+                </ol>
+                <div class="side">
+                  <div class="box box-call">
+                    <h4>Call 1122 if</h4>
+                    <ul>
+                      <li>They do not wake up within 1 to 2 minutes</li>
+                      <li>They are not breathing normally (start CPR)</li>
+                      <li>They hurt themselves when they fell</li>
+                    </ul>
+                  </div>
+                  <div class="box box-tip">
+                    <h4>Tip</h4>
+                    <ul><li>If they are not breathing normally, do not wait. Start <a href="cpr.html">CPR</a>.</li></ul>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </article>
+
+          <!-- ---------- NOSEBLEED ---------- -->
+          <article class="topic reveal" id="nosebleed" data-topic="nosebleed">
+            <button class="topic-head" aria-expanded="false">
+              <div class="topic-img">
+                <svg viewBox="0 0 64 64" aria-label="Nose with blood drop">
+                  <path d="M26 6c0 14-10 24-10 32 0 6 6 8 12 8h8" fill="none" stroke="#c62828" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M40 34c4 6 8 10 8 15a8 8 0 0 1-16 0c0-5 4-9 8-15z" fill="#c62828"/>
+                  <path d="M37 50a4 4 0 0 0 4 4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="topic-title">
+                <span class="badge badge-med">Common</span>
+                <h3>Nosebleed</h3>
+                <p>Bleeding from one or both nostrils.</p>
+              </div>
+              <span class="toggle-icon">+</span>
+            </button>
+            <div class="topic-body"><div class="inner">
+              <div class="topic-content">
+                <ol class="steps">
+                  <li><div><strong>Sit and lean forward</strong><span>Leaning forward stops blood running down the throat.</span></div></li>
+                  <li><div><strong>Pinch the soft part</strong><span>Pinch just above the nostrils for <b>10 to 15 minutes</b> without letting go.</span></div></li>
+                  <li><div><strong>Breathe through the mouth</strong><span>Spit out any blood instead of swallowing it.</span></div></li>
+                  <li><div><strong>Rest afterwards</strong><span>Avoid blowing the nose or heavy exercise for the rest of the day.</span></div></li>
+                </ol>
+                <div class="side">
+                  <div class="box box-dont">
+                    <h4>Do not</h4>
+                    <ul>
+                      <li>Tilt the head backwards</li>
+                      <li>Lie down flat</li>
+                    </ul>
+                  </div>
+                  <div class="box box-call">
+                    <h4>Get help if</h4>
+                    <ul>
+                      <li>Bleeding lasts more than 20 minutes</li>
+                      <li>It started after a hit to the head</li>
+                      <li>The person feels dizzy or weak</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </article>
+
+          <div class="no-results">No topic matches your search. Try "burn", "blood" or "cough".</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== First-aid kit checklist ===== -->
+    <section class="section" style="background:#fff">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Be prepared</span>
+          <h2>Is your first-aid kit ready?</h2>
+          <p>Tick the items you already have at home.</p>
+        </div>
+        <div class="kit-progress reveal">
+          <span id="kitText">0 items ready</span>
+          <div class="bar"><div id="kitBar"></div></div>
+        </div>
+        <div class="kit-grid reveal">
+          <label class="kit-item"><input type="checkbox"> Plasters (various sizes)</label>
+          <label class="kit-item"><input type="checkbox"> Sterile gauze pads</label>
+          <label class="kit-item"><input type="checkbox"> Crepe bandage</label>
+          <label class="kit-item"><input type="checkbox"> Disposable gloves</label>
+          <label class="kit-item"><input type="checkbox"> Antiseptic wipes</label>
+          <label class="kit-item"><input type="checkbox"> Medical tape</label>
+          <label class="kit-item"><input type="checkbox"> Scissors &amp; tweezers</label>
+          <label class="kit-item"><input type="checkbox"> Thermometer</label>
+          <label class="kit-item"><input type="checkbox"> Cling film (for burns)</label>
+          <label class="kit-item"><input type="checkbox"> Emergency numbers card</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Someone not breathing?</h2>
+            <p>Call 1122 and start CPR right away. Every minute counts.</p>
+          </div>
+          <div class="hero-actions" style="margin-top:0">
+            <a href="tel:1122" class="btn btn-red">Call 1122</a>
+            <a href="cpr.html" class="btn btn-white">Open CPR guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>LifeLine: First-Aid &amp; Emergency</h4>
+          <p>An ICT project giving simple first-aid steps and emergency contacts for Pakistan.</p>
+          <p class="disclaimer">This website is for learning only and does not replace professional medical training or advice.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="firstaid.html">First Aid</a></li>
+            <li><a href="cpr.html">CPR</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+            <li><a href="hospital.html">Hospitals</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Emergency</h4>
+          <ul>
+            <li><a href="tel:1122">Rescue 1122</a></li>
+            <li><a href="tel:115">Edhi 115</a></li>
+            <li><a href="tel:15">Police 15</a></li>
+            <li><a href="tel:16">Fire 16</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; 2026 LifeLine ICT Project. Made by our group.</div>
+    </div>
+  </footer>
+
+  <a href="tel:1122" class="fab" aria-label="Call Rescue 1122">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+    <span class="fab-text">Call 1122</span>
+  </a>
+  <button class="back-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="js/firstaid.js"></script>
+</body>
+</html>
