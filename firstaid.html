@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>First Aid Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .aid-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+            text-align: left;
+        }
+        .aid-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            border: 1px solid #c62828;
+            overflow: hidden;
+        }
+        .aid-card h3 {
+            background: #c62828;
+            color: white;
+            font-size: 1.4rem;
+            margin: 0;
+            padding: 15px 20px;
+        }
+        .aid-card .content {
+            padding: 20px;
+        }
+        .aid-card p {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+        .aid-card .highlight {
+            color: #c62828;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="firstaid.html" class="active">First Aid</a>
+        <a href="cpr.html">CPR</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="hospital.html">Hospitals</a>
+        <a href="disaster.html">Disaster Prep</a>
+        <a href="report.html">Report</a>
+    </nav>
+
+    <main>
+        <div style="text-align: center; margin: 40px auto 20px; max-width: 700px; padding: 0 20px;">
+            <h2 style="color: #c62828; font-size: 2.2rem;">Basic First Aid Guide</h2>
+            <p style="color: #555; font-size: 1.1rem;">Simple, step-by-step instructions for common injuries.</p>
+        </div>
+        
+        <div class="aid-grid">
+
+            <div class="aid-card">
+                <h3>🔥 Burns</h3>
+                <div class="content">
+                    <p><span class="highlight">1. Stop the burning:</span> Move away from the heat source.</p>
+                    <p><span class="highlight">2. Cool it:</span> Hold under cool running water for 20 minutes.</p>
+                    <p><span class="highlight">3. Cover:</span> Use cling film or a clean, non-fluffy cloth.</p>
+                    <p><span class="highlight">Do not:</span> Apply ice, butter, or toothpaste.</p>
+                </div>
+            </div>
+
+            <div class="aid-card">
+                <h3>🩸 Cuts & Bleeding</h3>
+                <div class="content">
+                    <p><span class="highlight">1. Press:</span> Apply firm pressure with a clean cloth.</p>
+                    <p><span class="highlight">2. Elevate:</span> Raise the injured area above the heart if possible.</p>
+                    <p><span class="highlight">3. Clean & Cover:</span> Rinse gently and apply a bandage.</p>
+                    <p><span class="highlight">Do not:</span> Remove objects deeply stuck in the wound.</p>
+                </div>
+            </div>
+
+            <div class="aid-card">
+                <h3>😮 Choking</h3>
+                <div class="content">
+                    <p><span class="highlight">1. Cough:</span> Encourage them to cough if they can.</p>
+                    <p><span class="highlight">2. Back blows:</span> Give 5 firm hits between the shoulder blades.</p>
+                    <p><span class="highlight">3. Abdominal thrusts:</span> Give 5 quick inward and upward pulls to the belly.</p>
+                    <p><span class="highlight">If they faint:</span> Start CPR immediately.</p>
+                </div>
+            </div>
+
+            <div class="aid-card">
+                <h3>😵 Fainting</h3>
+                <div class="content">
+                    <p><span class="highlight">1. Lay them down:</span> Help them lie flat on their back.</p>
+                    <p><span class="highlight">2. Raise legs:</span> Lift their legs about 30 cm to get blood flowing to the brain.</p>
+                    <p><span class="highlight">3. Fresh air:</span> Loosen tight clothing and give them space.</p>
+                    <p><span class="highlight">If they don't wake up:</span> Check breathing and call 1122.</p>
+                </div>
+            </div>
+
+            <div class="aid-card">
+                <h3>👃 Nosebleeds</h3>
+                <div class="content">
+                    <p><span class="highlight">1. Sit up:</span> Keep the person sitting upright, leaning slightly forward.</p>
+                    <p><span class="highlight">2. Pinch:</span> Pinch the soft part of the nose for 10-15 minutes.</p>
+                    <p><span class="highlight">3. Breathe:</span> Tell them to breathe through their mouth.</p>
+                    <p><span class="highlight">Do not:</span> Tilt the head backwards (blood will go down the throat).</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 First-Aid & Emergency. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
