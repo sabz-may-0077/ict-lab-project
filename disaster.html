@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Disaster Preparedness</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Very simple grid for the cards */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        /* Simple card design with a red background header */
+        .card {
+            background: #ffffff;
+            border: 1px solid #c62828; /* Red border */
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: left;
+        }
+        .card-header {
+            background: #c62828; /* Solid red header */
+            color: white;
+            padding: 15px;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-body p {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .card-body strong {
+            color: #c62828; /* Red text for 'Before/During/After' */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="firstaid.html">First Aid</a>
+        <a href="cpr.html">CPR</a>
+        <a href="contacts.html">Contacts</a>
+        <a href="hospital.html">Hospitals</a>
+        <a href="disaster.html" class="active">Disaster Prep</a>
+        <a href="report.html">Report</a>
+    </nav>
+
+    <main style="text-align: center; padding: 40px 20px;">
+        <h2 style="color: #c62828; font-size: 2rem;">Disaster Preparedness</h2>
+        <p style="color: #555; max-width: 700px; margin: 0 auto 20px;">
+            Knowing what to do before, during, and after an emergency can save lives. Review the guide below to stay prepared.
+        </p>
+
+        <div class="grid-container">
+
+            <div class="card">
+                <div class="card-header">🌍 Earthquakes</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Secure heavy furniture. Identify safe spots under tables.</p>
+                    <p><strong>During:</strong> DROP, COVER, and HOLD ON. Stay away from windows.</p>
+                    <p><strong>After:</strong> Check for injuries. Expect aftershocks. Do not use elevators.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">🌊 Floods</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Know evacuation routes. Move documents to higher ground.</p>
+                    <p><strong>During:</strong> Move to higher ground immediately. Never drive through floodwaters.</p>
+                    <p><strong>After:</strong> Avoid contaminated water. Boil water before drinking.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">🔥 Fires</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Install smoke alarms. Plan two ways out.</p>
+                    <p><strong>During:</strong> Get out fast. Stay low. STOP, DROP, and ROLL if clothes catch fire.</p>
+                    <p><strong>After:</strong> Stay outside. Call the Fire Brigade (16).</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">🌡️ Heatwaves</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Stay hydrated. Avoid going out between 12 PM and 3 PM.</p>
+                    <p><strong>During:</strong> Wear loose clothing. Never leave children or pets in a parked car.</p>
+                    <p><strong>After:</strong> If someone has heatstroke, cool their skin and call 1122.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">⛰️ Landslides</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Be aware of areas prone to landslides after heavy rain.</p>
+                    <p><strong>During:</strong> Move away from the path of the landslide fast. Protect your head.</p>
+                    <p><strong>After:</strong> Stay away from the slide area. Listen to local news.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">⛈️ Severe Storms</div>
+                <div class="card-body">
+                    <p><strong>Before:</strong> Bring in outdoor furniture. Charge your phones.</p>
+                    <p><strong>During:</strong> Stay indoors. Keep away from windows. Unplug electronics.</p>
+                    <p><strong>After:</strong> Watch out for fallen power lines.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 First-Aid & Emergency. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
