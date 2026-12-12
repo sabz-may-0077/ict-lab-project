@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nearest Hospital | First-Aid &amp; Emergency</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page { max-width: 900px; margin: 30px auto; padding: 0 16px; font-family: Arial, sans-serif; }
+    .page h1 { color: #c62828; text-align: center; }
+    .intro { text-align: center; color: #444; }
+    .btn {
+      display: inline-block; margin: 8px; padding: 14px 26px; border: none;
+      background: #c62828; color: #fff; font-size: 18px; font-weight: bold;
+      border-radius: 10px; cursor: pointer; text-decoration: none;
+    }
+    .btn:hover { background: #8e0000; }
+    .center { text-align: center; }
+    #status { text-align: center; color: #555; min-height: 20px; }
+    .map-box { margin-top: 20px; border: 3px solid #c62828; border-radius: 10px; overflow: hidden; }
+    .map-box iframe { width: 100%; height: 420px; border: 0; display: block; }
+    .tips { background: #e8f5e9; border-left: 5px solid #2e7d32; padding: 14px 20px; margin-top: 30px; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="firstaid.html">First Aid</a>
+    <a href="cpr.html">CPR</a>
+    <a href="contacts.html">Contacts</a>
+    <a href="hospital.html" class="active">Hospitals</a>
+    <a href="disaster.html">Disaster Prep</a>
+    <a href="report.html">Report</a>
+  </nav>
+
+  <main class="page">
+    <h1>Find the Nearest Hospital</h1>
+    <p class="intro">Press the button to find hospitals near you, or look at the map below.</p>
+
+    <div class="center">
+      <button class="btn" onclick="findHospitals()">&#128205; Find Hospitals Near Me</button>
+      <a class="btn" href="tel:1122">&#128222; Call 1122</a>
+    </div>
+    <p id="status"></p>
+
+    <!-- Map: change "Lahore" to your own city -->
+    <div class="map-box">
+      <iframe id="map"
+        src="https://www.google.com/maps?q=hospitals+in+Lahore&output=embed"
+        loading="lazy" title="Hospitals map"></iframe>
+    </div>
+
+    <div class="tips">
+      <h3>Before you go to the hospital</h3>
+      <ul>
+        <li>If the person is badly hurt, call 1122 instead of driving them yourself.</li>
+        <li>Take the patient's ID card and any medicines they use.</li>
+        <li>Go to the Emergency (ER) department.</li>
+        <li>Tell a family member where you are going.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 First-Aid &amp; Emergency | ICT Project</p>
+  </footer>
+
+  <script>
+    // Uses the browser's location to show hospitals around the user
+    function findHospitals() {
+      var status = document.getElementById("status");
+      if (!navigator.geolocation) {
+        status.textContent = "Your browser cannot find your location.";
+        return;
+      }
+      status.textContent = "Finding your location...";
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          var lat = pos.coords.latitude;
+          var lng = pos.coords.longitude;
+          document.getElementById("map").src =
+            "https://www.google.com/maps?q=hospitals&ll=" + lat + "," + lng + "&z=14&output=embed";
+          status.textContent = "Showing hospitals near you.";
+        },
+        function () {
+          status.textContent = "Location not allowed. Showing the default map instead.";
+        }
+      );
+    }
+  </script>
+
+</body>
+</html>
